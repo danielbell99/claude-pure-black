@@ -1,0 +1,5 @@
+{
+  "name": "claude-pure-black",
+  "owner": { "name": "claude-pure-black" },
+  "plugins": [{ "name": "pure-black", "source": "./" }]
+}
